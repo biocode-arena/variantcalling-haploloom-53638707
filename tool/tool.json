@@ -1,0 +1,11 @@
+{
+  "name": "HaploLoom",
+  "version": "0.1.0",
+  "execution_profiles": [
+    {
+      "device": "cpu",
+      "sequence_type": "dna",
+      "read_technologies": ["illumina"]
+    }
+  ]
+}

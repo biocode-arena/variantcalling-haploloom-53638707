@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "5363870751d000a91928fb300c5bae75d168f902f610e0b8e8af56a6dc21e9d9",
+  "bench": "variantcalling",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.6.1",
+    "context": "none",
+    "development_id": "20261218T205311158167_variantcalling_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "1adbd1e1d444e9f2dbb9a16e54f4ffe4e33319e86a11d7f45aab87ba4979fb77",
+    "mode": "agent",
+    "model": "gemini-helium-xhigh",
+    "prompt_sha256": "f5c8cdd3b2087a2248e262563eac77c604cd53840aa066c7d1a61f98073d4f50",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "HaploLoom"
+}
